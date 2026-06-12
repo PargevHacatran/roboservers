@@ -1,0 +1,18 @@
+@use "./base/normalize";
+@use "./base/typography";
+
+@use "./utils/variables";
+
+@use "./layout/header";
+
+body {
+    background: var(--background-color);
+    color: #000;
+    font-family: "Inter",sans-serif;
+} 
+
+header,
+section,
+footer {
+    padding: 20px 250px;
+}
